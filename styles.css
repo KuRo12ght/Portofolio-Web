@@ -255,7 +255,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
 /* Bagian konten */
 .content-section { padding-block: 70px; border-top: 1px solid var(--line); }
 .section-heading { margin-bottom: 30px; }
-.section-heading h2, .contact-panel h2 {
+.section-heading h2 {
   margin-top: 12px;
   font-size: clamp(30px,4vw,48px);
   line-height: 1.15;
@@ -264,7 +264,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
 .section-description { margin-top: 12px; color: var(--muted); font-size: 15px; }
 .about-layout { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); align-items: start; gap: 45px; }
 .about-text p { margin-bottom: 16px; color: var(--muted); font-size: 16px; line-height: 1.85; }
-.info-panel, .skill-card, .project-card, .contact-panel {
+.info-panel, .skill-card, .project-card {
   border: 1px solid var(--line);
   border-radius: 16px;
   background: linear-gradient(145deg,rgba(23,31,53,.8),rgba(15,21,39,.8));
@@ -302,17 +302,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
 .project-content > p:not(.project-category) { margin-top: 9px; color: var(--muted); font-size: 14px; }
 .project-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
 
-/* Pendidikan dan kontak */
-.timeline { margin-left: 8px; padding-left: 26px; border-left: 1px solid rgba(72,230,255,.35); }
-.timeline-item { position: relative; padding-bottom: 18px; }
-.timeline-dot { position: absolute; top: 5px; left: -33px; width: 13px; height: 13px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 14px rgba(72,230,255,.4); }
-.timeline-status { color: var(--cyan); font-size: 10px; font-weight: 700; letter-spacing: .12em; }
-.timeline-item h3 { margin-top: 10px; font-size: 24px; }
-.timeline-major { color: var(--purple); font-weight: 600; }
-.timeline-description { max-width: 680px; margin-top: 10px; color: var(--muted); }
-.contact-panel { padding: clamp(24px,5vw,48px); }
-.contact-description { max-width: 620px; margin-top: 14px; color: var(--muted); }
-.contact-panel .button { margin-top: 22px; }
 .site-footer { padding-block: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .site-footer a:hover { color: var(--cyan); }
 
@@ -373,7 +362,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
   .chip-bottom { bottom: 5px; left: 0; }
   .content-section { padding-block: 38px; }
   .section-heading { margin-bottom: 20px; }
-  .section-heading h2, .contact-panel h2 { font-size: clamp(28px,7.5vw,40px); }
+  .section-heading h2 { font-size: clamp(28px,7.5vw,40px); }
   .about-layout { grid-template-columns: 1fr; gap: 18px; }
   .about-text p { font-size: 15px; }
   .info-panel { padding: 16px; }
@@ -387,10 +376,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
   .projects-grid { grid-template-columns: 1fr; gap: 16px; }
   .project-preview { min-height: 130px; }
   .project-content { padding: 16px; }
-  .timeline { padding-left: 20px; }
-  .timeline-dot { left: -27px; }
-  .timeline-item h3 { font-size: 20px; }
-  .contact-panel { padding: 20px; }
   .site-footer { font-size: 11px; gap: 10px; }
 }
 
@@ -411,3 +396,4 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
     transition-duration: .01ms !important;
   }
 }
+
