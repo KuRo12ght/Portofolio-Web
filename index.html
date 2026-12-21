@@ -11,92 +11,162 @@
 <body>
   <header class="site-header">
     <nav class="navbar" aria-label="Navigasi utama">
-      <a class="brand" href="#beranda" aria-label="Portofolio Zakharia, beranda">
+      <a class="brand" href="#beranda" aria-label="Zakharia, beranda">
         <span class="brand-mark">Z<span>.</span></span>
-        <span class="brand-name">ZAKHARIA<span class="brand-dot">/</span>PORTFOLIO</span>
+        <span class="brand-name">ZAKHARIA<span class="accent">/</span>PORTFOLIO</span>
       </a>
-      <div class="menu">
-        <a class="menu-link active" href="#beranda"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Beranda</span></a>
-        <a class="menu-link" href="#tentang"><i class="fa-solid fa-user" aria-hidden="true"></i><span>Tentang</span></a>
-        <a class="menu-link" href="#minat"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><span>Minat</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="mainMenu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <div class="menu" id="mainMenu">
+        <a class="menu-link active" href="#beranda" aria-current="location">Beranda</a>
+        <a class="menu-link" href="#tentang">Tentang</a>
+        <a class="menu-link" href="#keahlian">Keahlian</a>
+        <a class="menu-link" href="#proyek">Proyek</a>
+        <a class="menu-link" href="#pendidikan">Pendidikan</a>
+        <a class="menu-link" href="#kontak">Kontak</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-wrap" id="beranda">
+    <section class="hero container" id="beranda">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> PORTOFOLIO • SISTEM INFORMASI</p>
+        <p class="eyebrow"><span class="status-dot"></span> PORTOFOLIO · SISTEM INFORMASI</p>
         <h1>Halo, saya<br><span class="gradient-text">Zakharia Armel.</span></h1>
-        <p class="hero-description">
-          Mahasiswa Universitas Binaniaga Indonesia yang sedang membangun
-          kemampuan di bidang IT.
-        </p>
+        <p class="hero-description">Mahasiswa Sistem Informasi di Universitas Binaniaga Indonesia. Saya sedang mengembangkan kemampuan dalam pemrograman, pengembangan web, dan teknologi informasi.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#tentang">Kenali Saya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-          <a class="button button-quiet" href="#minat">Lihat Minat</a>
+          <a class="button button-quiet" href="#proyek">Lihat Proyek</a>
         </div>
-        <div class="hero-note"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Belajar hari ini, berkembang setiap hari.</div>
+        <p class="hero-note"><i class="fa-solid fa-terminal" aria-hidden="true"></i> Belajar hari ini, berkembang setiap hari.</p>
       </div>
-
-      <div class="hero-art" aria-label="Ilustrasi tema gaming">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
+      <div class="hero-art">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
         <div class="game-card">
           <div class="card-topline"><span>PLAYER PROFILE</span><span class="live-indicator">● ONLINE</span></div>
-          <div class="avatar-frame">
-            <div class="avatar-glow"></div>
-            <div class="avatar-monogram">Z<span>.</span></div>
-            <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
-            <span class="corner corner-bl"></span><span class="corner corner-br"></span>
-          </div>
+          <div class="avatar-frame"><div class="avatar-monogram">Z<span>.</span></div></div>
           <p class="card-label">CURRENT CLASS</p>
-          <h2>Information<br>Systems Student</h2>
+          <h2>Information Systems Student</h2>
           <div class="card-divider"></div>
-          <div class="card-bottom"><span>QUEST</span><span class="quest-value"><i class="fa-solid fa-code" aria-hidden="true"></i> Level up coding skills</span></div>
+          <div class="card-bottom"><span>FOCUS</span><span class="quest-value"><i class="fa-solid fa-code" aria-hidden="true"></i> Web Development</span></div>
         </div>
-        <div class="float-chip chip-top"><i class="fa-solid fa-bolt" aria-hidden="true"></i> KEEP BUILDING</div>
-        <div class="float-chip chip-bottom"><span class="chip-pulse"></span> NEXT: CREATE</div>
-        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+        <div class="float-chip chip-top" aria-hidden="true"><i class="fa-solid fa-bolt"></i> KEEP BUILDING</div>
+        <div class="float-chip chip-bottom" aria-hidden="true"><span class="chip-pulse"></span> LEARNING</div>
       </div>
     </section>
 
-    <section class="about section-wrap" id="tentang">
+    <section class="content-section container" id="tentang">
       <div class="section-heading">
         <p class="eyebrow">01 / TENTANG SAYA</p>
-        <h2>Mulai dari rasa ingin tahu<span class="gradient-text">.</span></h2>
+        <h2>Perkenalkan<span class="gradient-text">.</span></h2>
       </div>
-      <p class="about-copy">
-        Saya Zakharia Armel Kasamu, mahasiswa jurusan Sistem Informasi di
-        Universitas Binaniaga Indonesia. Saya ingin terus belajar dan memiliki
-        keahlian dalam bidang IT.
-      </p>
+      <div class="about-layout">
+        <div class="about-text">
+          <p>Nama saya Zakharia Armel Kasamu. Saya merupakan mahasiswa jurusan Sistem Informasi di Universitas Binaniaga Indonesia.</p>
+          <p>Saya tertarik pada pengembangan website, pemrograman, dan bagaimana sistem informasi dapat membantu menyelesaikan masalah dalam kehidupan sehari-hari.</p>
+          <p>Portofolio ini menjadi tempat saya mendokumentasikan perjalanan belajar, proyek kuliah, dan perkembangan kemampuan di bidang IT.</p>
+        </div>
+        <div class="info-panel">
+          <h3>Informasi Profil</h3>
+          <div class="info-row"><span>Nama</span><strong>Zakharia Armel Kasamu</strong></div>
+          <div class="info-row"><span>Jurusan</span><strong>Sistem Informasi</strong></div>
+          <div class="info-row"><span>Kampus</span><strong>Universitas Binaniaga Indonesia</strong></div>
+          <div class="info-row"><span>Status</span><strong class="accent">Mahasiswa</strong></div>
+        </div>
+      </div>
     </section>
 
-    <div class="section-separator" aria-hidden="true">
-      <span>LEVEL UP</span>
-    </div>
+    <section class="content-section container" id="keahlian">
+      <div class="section-heading">
+        <p class="eyebrow">02 / KEAHLIAN</p>
+        <h2>Teknologi yang dipelajari<span class="gradient-text">.</span></h2>
+        <p class="section-description">Bidang yang sedang saya pelajari dan kembangkan.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <i class="fa-brands fa-html5 skill-icon" aria-hidden="true"></i>
+          <h3>HTML</h3><p>Membuat struktur halaman website dengan elemen semantik.</p>
+          <span class="skill-tag">Web Foundation</span>
+        </article>
+        <article class="skill-card">
+          <i class="fa-brands fa-css3-alt skill-icon" aria-hidden="true"></i>
+          <h3>CSS</h3><p>Mengatur desain, tata letak, dan tampilan responsif website.</p>
+          <span class="skill-tag">Web Styling</span>
+        </article>
+        <article class="skill-card">
+          <i class="fa-brands fa-js skill-icon" aria-hidden="true"></i>
+          <h3>JavaScript</h3><p>Mempelajari logika pemrograman dan interaksi pada website.</p>
+          <span class="skill-tag">Programming</span>
+        </article>
+        <article class="skill-card">
+          <i class="fa-solid fa-database skill-icon" aria-hidden="true"></i>
+          <h3>Database</h3><p>Mempelajari konsep basis data dan pengelolaan data relasional.</p>
+          <span class="skill-tag">Data Management</span>
+        </article>
+      </div>
+    </section>
 
-    <section class="focus section-wrap" id="minat">
-      <div class="focus-panel">
-        <div>
-          <p class="eyebrow">02 / FOKUS SAYA</p>
-          <h2>Skill tree<br><span class="gradient-text">sedang dibangun.</span></h2>
-        </div>
-        <div class="focus-tags">
-          <span><i class="fa-solid fa-database" aria-hidden="true"></i> Sistem Informasi</span>
-          <span><i class="fa-solid fa-code" aria-hidden="true"></i> Pemrograman</span>
-          <span><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i> Terus berkembang</span>
-        </div>
+    <section class="content-section container" id="proyek">
+      <div class="section-heading">
+        <p class="eyebrow">03 / PROYEK</p>
+        <h2>Hasil karya<span class="gradient-text">.</span></h2>
+        <p class="section-description">Dokumentasi proyek pribadi dan pembelajaran.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-preview preview-web"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i></div>
+          <div class="project-content">
+            <p class="project-category">WEB DEVELOPMENT</p>
+            <h3>Website Portofolio</h3>
+            <p>Website pribadi untuk menampilkan profil, pendidikan, keahlian, dan hasil pembelajaran.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <!-- Ganti dengan proyek kuliah yang sudah selesai. -->
+        <article class="project-card">
+          <div class="project-preview preview-system"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+          <div class="project-content">
+            <p class="project-category">SISTEM INFORMASI</p>
+            <h3>Proyek Berikutnya</h3>
+            <p>Bagian ini disiapkan untuk proyek sistem informasi atau tugas kuliah yang akan ditampilkan.</p>
+            <div class="project-tags"><span>Belum ditambahkan</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section container" id="pendidikan">
+      <div class="section-heading">
+        <p class="eyebrow">04 / PENDIDIKAN</p>
+        <h2>Perjalanan pendidikan<span class="gradient-text">.</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="timeline-status">SEDANG MENEMPUH PENDIDIKAN</p>
+          <h3>Universitas Binaniaga Indonesia</h3>
+          <p class="timeline-major">Sistem Informasi</p>
+          <p class="timeline-description">Mempelajari sistem informasi, pemrograman, basis data, dan penerapan teknologi dalam organisasi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section container" id="kontak">
+      <div class="contact-panel">
+        <p class="eyebrow">05 / KONTAK</p>
+        <h2>Mari terhubung<span class="gradient-text">.</span></h2>
+        <p class="contact-description">Saya terbuka untuk diskusi mengenai proyek kuliah, kolaborasi, dan kesempatan belajar di bidang IT.</p>
+        <!-- Ganti EMAIL_KAMU dengan alamat email asli sebelum mengaktifkan tautan. -->
+        <a class="button button-primary" href="mailto:zakhariaak@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Hubungi Saya</a>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <span>© 2026 Zakharia Armel Kasamu</span>
-    <span>PLAYER 01<i class="fa-solid fa-gamepad" aria-hidden="true"></i></span>
+  <footer class="site-footer container">
+    <span>© <span id="year">2026</span> Zakharia Armel Kasamu</span>
+    <a href="#beranda">Kembali ke atas <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
