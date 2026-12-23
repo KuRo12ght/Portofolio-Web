@@ -397,3 +397,27 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
   }
 }
 
+
+/* Kontak */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  transition: color 180ms, border-color 180ms;
+}
+.social-link i { color: var(--cyan); font-size: 20px; }
+.social-link:hover { color: var(--cyan); border-color: var(--cyan); }
+@media (max-width: 680px) {
+  .social-links { display: grid; grid-template-columns: 1fr; }
+}
